@@ -1,0 +1,13 @@
+tipo:Super:20000:19970.0
+tipo:Extra:22000:21889.999636363635
+tipo:Diesel:11000:2975.0
+tipo:Normal:12000:9990.0
+surtidor:Sofia:Super:20.0:Extra:3.636363636363636E-4:Diesel:10.0:Normal:0.0
+surtidor:Esteban:Super:0.0:Extra:10.0:Diesel:0.0:Normal:0.0
+surtidor:Juan:Super:0.0:Extra:0.0:Diesel:15.0:Normal:0.0
+surtidor:Juan:Super:10.0:Extra:0.0:Diesel:0.0:Normal:10.0
+empleado:Camilo:0
+empleado:Laura:0
+empleado:Sofia:510008
+empleado:Juan:485000
+empleado:Esteban:220000
